@@ -1,0 +1,49 @@
+{
+  "flows": [
+    {
+      "channel": "Meta",
+      "headline": "Know who said what, in every meeting",
+      "paywall_opens_on": "Pro · Yearly, under the note they just made (“Your first note is ready”)",
+      "note": "a sample meeting with three named speakers and a decision, a to-do and a risk before any price; the ad today opens plaud.kr"
+    },
+    {
+      "channel": "Meta",
+      "headline": "Two weeks to try it. Make them count.",
+      "paywall_opens_on": "Starter, Pro and Unlimited side by side, the column picked by their hours a week",
+      "note": "asks “How many hours of conversations do you have a week?” and shows one Ask Plaud answer with its source first"
+    },
+    {
+      "channel": "Google",
+      "headline": "Every meeting and class, in 112+ languages",
+      "paywall_opens_on": "Pro yearly beside Unlimited yearly, under 4.88 stars and “Trusted by over 3 million professionals across 170+ countries”",
+      "note": "asks which languages they work in; a Spanish transcript with the summary in their language"
+    }
+  ],
+  "prices": {
+    "yearly": "$99.99",
+    "monthly": "$17.99",
+    "trial": "none",
+    "source": "US App Store listing, In-App Purchases (“Pro Plan(Annually)”, “Pro Plan(Monthly)”, “Unlimited Plan(Annually)” $239.99, “600 Minutes Package” $12.99); plaud.ai pricing page"
+  },
+  "today": {
+    "text": "every device owner, whichever ad sold it, meets the same first launch: What’s new cards or sign-in first, three profile questions, and “Unlock Starter Plan” with no price",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "What do you record most?",
+    "How many hours of conversations do you have a week?",
+    "Which languages do your meetings and classes happen in?"
+  ],
+  "paywall": {
+    "headline": "Every meeting, with who said what",
+    "uses_answers": true
+  },
+  "rebuild": "each ad opens its own first launch: one question, a first note before the price, a priced paywall that names the job, the 600 Minutes Package on ✕, and the account asked for last",
+  "ideas": [
+    {"n": 1, "title": "A first note before any price", "screen": "First note", "outcome": "CR +10–20%"},
+    {"n": 2, "title": "Ask one thing, then use the answer", "screen": "One question", "outcome": "CR +10–20%"},
+    {"n": 3, "title": "Put the plans in the first launch, with the year’s saving", "screen": "Paywall", "outcome": "CR +5–15% · ARPU +10–15%"},
+    {"n": 4, "title": "Ask for the account after the first note", "screen": "Account", "outcome": "CR +5–10% · ARPU +10–17%"},
+    {"n": 5, "title": "Catch the ✕ with the 600 Minutes Package", "screen": "On ✕", "outcome": "ARPU +10–15%"}
+  ]
+}
